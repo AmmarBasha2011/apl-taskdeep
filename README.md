@@ -135,7 +135,6 @@ pip install amqp billiard celery croniter kombu vine
 | `Serializer_سجلّ_لوادس` | `kombu.serialization.SerializerRegistry.loads` | دالة |
 | `Serializer_لا_INSTALLED` | `kombu.exceptions.SerializerNotInstalled` | دالة |
 | `TCP_ناقل` | `amqp.transport.TCPTransport` | دالة |
-| `UUID_للاستدعاء` | `kombu.utils.uuid.Callable` | دالة |
 | `V_إهجار_تحذير` | `amqp.channel.VDeprecationWarning` | دالة |
 | `Whatever_IO_كتابة` | `celery.utils.text.WhateverIO.write` | دالة |
 | `Work_Controller_إشارة_مستهلك_إغلاق` | `celery.worker.WorkController.signal_consumer_close` | دالة |
@@ -932,7 +931,6 @@ pip install amqp billiard celery croniter kombu vine
 | `ريكففدس` | `billiard.reduction.recvfds` | دالة |
 | `ريكوفيرابلي_اتصال_خطأ` | `amqp.RecoverableConnectionError` | دالة |
 | `ريكوفيرابلي_قناة_خطأ` | `amqp.RecoverableChannelError` | دالة |
-| `ريلاتيفيديلتا_أسابيع` | `croniter.croniter.relativedelta.weeks` | دالة |
 | `زامن_مدير_R_اقفل` | `billiard.managers.SyncManager.RLock` | دالة |
 | `زامن_مدير_إشارة_مرور` | `billiard.managers.SyncManager.BoundedSemaphore` | دالة |
 | `زامن_مدير_اسم` | `billiard.managers.SyncManager.Namespace` | دالة |
@@ -2088,7 +2086,6 @@ pip install amqp billiard celery croniter kombu vine
 | `مواصفة_دالة_T` | `amqp.spec.method_t` | دالة |
 | `مواصفة_طابور` | `amqp.spec.Queue` | دالة |
 | `مواصفة_قناة` | `amqp.spec.Channel` | دالة |
-| `موحّد` | `croniter.croniter.relativedelta.normalized` | دالة |
 | `مورد_سهارير_أوقف` | `billiard.resource_sharer.stop` | دالة |
 | `مورد_سهارير_كرّر_ملف` | `billiard.resource_sharer.DupFd` | دالة |
 | `مورد_مقفل` | `amqp.ResourceLocked` | دالة |
@@ -2200,7 +2197,6 @@ pip install amqp billiard celery croniter kombu vine
 | `هاسهيد_تسلسل` | `kombu.connection.HashedSeq` | دالة |
 | `هافينج_مهلة` | `amqp.transport.SSLTransport.having_timeout` | دالة |
 | `هرب_نمطي` | `kombu.utils.text.escape_regex` | دالة |
-| `هو_32_بت` | `croniter.croniter.is_32bit` | دالة |
 | `هو_بريريلياسي` | `kombu.transport.redis.Version.is_prerelease` | دالة |
 | `هو_تفرّع` | `billiard.spawn.is_forking` | دالة |
 | `هو_ديفريلياسي` | `kombu.transport.redis.Version.is_devrelease` | دالة |
