@@ -453,7 +453,6 @@ pip install amqp billiard celery croniter kombu vine
 | `افعل_أوامر` | `celery.contrib.rdb.Pdb.do_commands` | دالة |
 | `افعل_اختصار` | `celery.contrib.rdb.Pdb.do_cl` | دالة |
 | `افعل_اخرج` | `celery.contrib.rdb.Pdb.do_exit` | دالة |
-| `افعل_استثناءات` | `celery.contrib.rdb.Pdb.do_exceptions` | دالة |
 | `افعل_استمرار` | `celery.contrib.rdb.Pdb.do_continue` | دالة |
 | `افعل_التالي` | `celery.contrib.rdb.Pdb.do_next` | دالة |
 | `افعل_بديل` | `celery.contrib.rdb.Pdb.do_unalias` | دالة |
@@ -492,7 +491,6 @@ pip install amqp billiard celery croniter kombu vine
 | `اكتمال_بديل` | `celery.contrib.rdb.Pdb.complete_unalias` | دالة |
 | `اكتمال_تجاهل` | `celery.contrib.rdb.Pdb.complete_ignore` | دالة |
 | `اكتمال_تصحيح` | `celery.contrib.rdb.Pdb.complete_debug` | دالة |
-| `اكتمال_سطر_أسماء` | `celery.contrib.rdb.Pdb.complete_multiline_names` | دالة |
 | `اكتمال_شرط` | `celery.contrib.rdb.Pdb.complete_condition` | دالة |
 | `اكتمال_عرض` | `celery.contrib.rdb.Pdb.complete_undisplay` | دالة |
 | `اكتمال_عطّل` | `celery.contrib.rdb.Pdb.complete_disable` | دالة |
@@ -503,8 +501,6 @@ pip install amqp billiard celery croniter kombu vine
 | `اكتمال_مصدر` | `celery.contrib.rdb.Pdb.complete_source` | دالة |
 | `اكتمال_هذا` | `celery.contrib.rdb.Pdb.complete_whatis` | دالة |
 | `الأمر` | `celery.contrib.rdb.Pdb.postcmd` | دالة |
-| `الإدخال` | `celery.contrib.rdb.Pdb.rlcompleter` | دالة |
-| `الإطار_محليّات` | `celery.contrib.rdb.Pdb.curframe_locals` | دالة |
 | `البناء_exc` | `billiard.einfo.rebuild_exc` | دالة |
 | `البناء_اتصال` | `billiard.connection.rebuild_connection` | دالة |
 | `البناء_ارينا` | `billiard.heap.rebuild_arena` | دالة |
@@ -1095,12 +1091,10 @@ pip install amqp billiard celery croniter kombu vine
 | `عنقود_بيانات` | `celery.bin.multi.Cluster.data` | دالة |
 | `عنقود_تشغيل` | `celery.bin.multi.Cluster.restart` | دالة |
 | `عيّن_افتح_عملية` | `billiard.context.set_spawning_popen` | دالة |
-| `عيّن_تتبّع_متزامن` | `celery.contrib.rdb.Pdb.set_trace_async` | دالة |
 | `عيّن_حد` | `kombu.pools.set_limit` | دالة |
 | `عيّن_حمّل_preload` | `billiard.context.BaseContext.set_forkserver_preload` | دالة |
 | `عيّن_عالج_عنوان` | `celery.platforms.set_process_title` | دالة |
 | `عيّن_للتنفيذ` | `billiard.context.BaseContext.set_executable` | دالة |
-| `عيّن_متغير_متغير` | `celery.contrib.rdb.Pdb.set_convenience_variable` | دالة |
 | `عُقدة_أرسل` | `kombu.pidbox.Node.dispatch` | دالة |
 | `عُقدة_استمع` | `kombu.pidbox.Node.listen` | دالة |
 | `عُقدة_رد` | `kombu.pidbox.Node.reply` | دالة |
@@ -1374,7 +1368,6 @@ pip install amqp billiard celery croniter kombu vine
 | `مسبوق_صارم_ريديس_حلل_استجابة` | `kombu.transport.redis.PrefixedStrictRedis.parse_response` | دالة |
 | `مسبوق_صارم_ريديس_نفّذ_أمر` | `kombu.transport.redis.PrefixedStrictRedis.execute_command` | دالة |
 | `مسبوق_صارم_ريديس_واشتراك` | `kombu.transport.redis.PrefixedStrictRedis.pubsub` | دالة |
-| `مستخدم_opcode` | `celery.contrib.rdb.Pdb.user_opcode` | دالة |
 | `مستخدم_أرجع` | `celery.contrib.rdb.Pdb.user_return` | دالة |
 | `مستخدم_استثناء` | `celery.contrib.rdb.Pdb.user_exception` | دالة |
 | `مستخدم_سطر` | `celery.contrib.rdb.Pdb.user_line` | دالة |
